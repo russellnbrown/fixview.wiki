@@ -1,5 +1,3 @@
-# FIX File Viewer
-
 ## Features
 
 The FIX File Viewer displays a log file of FIX messages in an easily readable format. It has a number of features:
