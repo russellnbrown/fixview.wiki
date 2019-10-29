@@ -12,3 +12,10 @@ The FIX File Viewer displays a log file of FIX messages in an easily readable fo
 
 ## Screenshots
 
+### The main screen showing fix messages and fields
+![Samples](https://github.com/russellnbrown/fixview/blob/master/screenshots/fixscreen.PNG)
+
+### The Order View screen showing messages relating to a particular order
+![Samples](https://github.com/russellnbrown/fixview/blob/master/screenshots/ordertrail.PNG)
+
+
