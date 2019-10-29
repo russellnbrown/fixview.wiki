@@ -16,4 +16,14 @@ The FIX File Viewer displays a log file of FIX messages in an easily readable fo
 ### The Order View screen showing messages relating to a particular order
 ![Samples](https://github.com/russellnbrown/fixview/blob/master/screenshots/ordertrail.PNG)
 
+## The Code
+
+The application is written in C# using WPF. It was developed using Visual Studio 2019 and uses the 4.5 version of the .NET framework.
+
+## Running
+
+Run the application with:
+
+**FixViewer.exe \<path of fix file\>**
+
 
